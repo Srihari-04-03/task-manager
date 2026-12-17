@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: Arial, sans-serif; background: #f1f5f9; color: #1e293b; }
+
+.container { max-width: 650px; margin: 40px auto; padding: 0 16px; }
+
+h1 { text-align: center; margin-bottom: 24px; }
+
+.task-form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.task-form input { flex: 1; min-width: 180px; padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; }
+
+button { padding: 9px 14px; border: none; border-radius: 6px; background: #2563eb; color: white; cursor: pointer; }
+button:hover { opacity: 0.85; }
+
+.message { padding: 10px; margin-bottom: 12px; background: #dbeafe; border-radius: 6px; }
+
+.task-list { list-style: none; }
+.task { display: flex; align-items: center; gap: 12px; padding: 14px; margin-bottom: 10px; background: white; border-radius: 8px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); }
+.task div { flex: 1; overflow-wrap: anywhere; }
+.task p { font-size: 14px; color: #64748b; }
+.task button:last-child { background: #dc2626; }
+.done h3 { text-decoration: line-through; color: #94a3b8; }
+
+@media (max-width: 500px) {
+  .task { flex-wrap: wrap; }
+  .task-form button { flex: 1; }
+}
